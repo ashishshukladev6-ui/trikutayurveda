@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>TRIKUT AYURVEDA | Ancient Wisdom, Modern Science</title>
+    <meta content="Experience the best in Ayurveda and Ayurvedic medicine with Trikut Ayurveda. Rooted in tradition, committed to your natural healing journey." name="description"/>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="css/style.css" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#23501e",
+                        "tertiary-fixed": "#afefe0",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-tint": "#3b6934",
+                        "earth-clay": "#A67C52",
+                        "on-secondary-fixed": "#271900",
+                        "on-primary-fixed": "#002201",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#a1d494",
+                        "surface-bright": "#f9f9f9",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#c2c9bb",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#93d3c5",
+                        "surface-dim": "#dadada",
+                        "inverse-on-surface": "#f1f1f1",
+                        "background": "#f9f9f9",
+                        "surface-container": "#eeeeee",
+                        "pure-white": "#FFFFFF",
+                        "on-background": "#1a1c1c",
+                        "surface": "#f9f9f9",
+                        "on-surface": "#1a1c1c",
+                        "inverse-primary": "#a1d494",
+                        "on-surface-variant": "#42493e",
+                        "primary-container": "#2d5a27",
+                        "on-secondary-container": "#704e00",
+                        "secondary": "#7d5700",
+                        "primary": "#154212",
+                        "tertiary-container": "#165a4f",
+                        "tertiary": "#004138",
+                        "on-primary": "#ffffff",
+                        "ink": "#1A1A1A",
+                        "on-tertiary-fixed-variant": "#055046",
+                        "surface-container-low": "#f3f3f3",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "secondary-fixed": "#ffdeab",
+                        "outline": "#72796e",
+                        "inverse-surface": "#2f3131",
+                        "secondary-fixed-dim": "#fbbb43",
+                        "on-secondary-fixed-variant": "#5f4100",
+                        "primary-fixed": "#bcf0ae",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed": "#00201b",
+                        "secondary-container": "#febe46",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#90cfc1",
+                        "on-primary-container": "#9dd090",
+                        "deep-forest": "#1B3617"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "caption": ["Hanken Grotesk"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "display-lg": ["Libre Caslon Text"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "label-md": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Libre Caslon Text"]
+                    },
+                    "fontSize": {
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+   
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-primary pb-16 md:pb-0">
+
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full bg-surface/90 backdrop-blur-md z-50 shadow-sm">
+    <nav class="flex justify-between my-nav items-center px-4 md:px-margin-desktop py-3 max-w-container-max mx-auto">
+        <div class="flex items-center gap-2">
+            <!-- Mobile Menu Trigger Button -->
+            <button id="menu-btn" type="button" class="md:hidden flex items-center justify-center p-2 text-primary focus:outline-none">
+                <span class="material-symbols-outlined text-[28px]">menu</span>
+            </button>
+            <img alt="Trikut Ayurveda Logo" class="h-12 md:h-20 object-contain" src="images/trikut-ayurveda.webp"/>
+            <span class="font-headline-md text-[18px] md:text-headline-md tracking-tight text-primary font-bold">TRIKUT AYURVEDA</span>
+        </div>
+        
+        <!-- Desktop Navigation links -->
+        <div class="hidden md:flex gap-6 items-center">
+            <a class="text-primary font-bold transition-colors" href="#">Home</a>
+            <a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">Products</a>
+            <a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">About</a>
+            <a class="text-on-surface-variant hover:text-primary-container transition-colors" href="#">Contact</a>
+        </div>
+        
+        <a class="flex items-center gap-1 bg-primary text-on-primary px-4 py-2 rounded-full font-label-md hover:opacity-80 transition-all duration-200 text-sm md:text-base" href="tel:+917234845626">
+            <span class="material-symbols-outlined text-[18px]">call</span>
+            <span class="hidden sm:inline">Call Us</span>
+        </a>
+    </nav>
+</header>
+
+<!-- Mobile Side Menu Drawer (Slides out from Left) -->
+<div id="side-drawer" class="fixed inset-0 z-50 pointer-events-none invisible transition-all duration-300">
+    <!-- Dark Transparent Overlay Backdrop -->
+    <div id="drawer-overlay" class="absolute inset-0 bg-black/60 opacity-0 transition-opacity duration-300 pointer-events-auto cursor-pointer"></div>
+    
+    <!-- Drawer Body Content Box -->
+    <div id="drawer-content" class="absolute top-0 left-0 w-[280px] h-full bg-surface shadow-2xl p-6 flex flex-col transform -translate-x-full transition-transform duration-300 pointer-events-auto">
+        <div class="flex justify-between items-center mb-8 border-b pb-4">
+            <div class="flex items-center gap-2">
+                <img alt="Logo" class="h-10" src="images/trikut-ayurveda.webp"/>
+                <span class="font-headline-md text-[18px] text-primary font-bold">Trikut Ayurveda</span>
+            </div>
+            <button id="close-btn" type="button" class="text-on-surface-variant hover:text-error focus:outline-none">
+                <span class="material-symbols-outlined text-[24px]">close</span>
+            </button>
+        </div>
+        <div class="flex flex-col gap-4 text-lg">
+            <a class="text-primary font-bold py-2 border-b border-outline-variant/30" href="#">Home</a>
+            <a class="text-on-surface-variant hover:text-primary py-2 border-b border-outline-variant/30" href="#products">Products</a>
+            <a class="text-on-surface-variant hover:text-primary py-2 border-b border-outline-variant/30" href="#">Services</a>
+            <a class="text-on-surface-variant hover:text-primary py-2 border-b border-outline-variant/30" href="#">Wellness</a>
+        </div>
+        <div class="mt-auto pt-6">
+            <a class="flex justify-center items-center gap-2 bg-primary text-on-primary py-3 rounded-full font-label-md w-full" href="tel:+917234845626">
+                <span class="material-symbols-outlined">call</span>
+                <span>Contact Us</span>
+            </a>
+        </div>
+    </div>
+</div>
+<main class=" pb-24 md:pb-16">
+<!-- Hero Section -->
+<section class="hero-gradient mycontact relative h-[400px] md:h-[500px] flex items-center justify-center text-center px-margin-mobile" data-alt="A serene Ayurvedic setting featuring wooden mortar and pestle with fresh green herbs like basil and mint scattered around on a textured stone surface. The lighting is soft and natural, filtering through a nearby window to create a calm, medical-grade botanical aesthetic with deep forest green and earthy tones. High-end lifestyle photography for a premium wellness brand.">
+<div class="max-w-3xl animate-in fade-in slide-in-from-bottom-4 duration-1000">
+<h2 class="font-display-lg text-display-lg text-pure-white mb-4">Get in Touch</h2>
+<p class="font-body-lg text-body-lg text-surface-variant leading-relaxed">
+                    Ancient Wisdom, Modern Science — Your Journey to Wellness Starts Here.
+                </p>
+</div>
+</section>
+<!-- Content Grid -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Contact Details -->
+<div class="lg:col-span-5 space-y-12">
+<div class="space-y-6">
+<h3 class="font-headline-lg text-headline-lg text-deep-forest">Contact Details</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We're here to guide your path to holistic health. Reach out via any of these channels.</p>
+</div>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-pure-white" data-icon="location_on">location_on</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-deep-forest mb-1">Our Location</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Moh Karwala, Firozabad,<br/>District Firozabad.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-pure-white" data-icon="call">call</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-deep-forest mb-1">Phone Number</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="tel:+917234845626">+91 7234845626</a>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-pure-white" data-icon="mail">mail</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-deep-forest mb-1">Email Address</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="mailto:trikutayurvedapvtltd@gmail.com">trikutayurvedapvtltd@gmail.com</a>
+</div>
+</div>
+</div>
+<!-- Follow Us -->
+<div class="pt-8 space-y-4">
+<h4 class="font-label-md text-label-md text-deep-forest uppercase tracking-widest">Follow Us</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center hover:bg-primary-container hover:text-pure-white transition-all rounded-lg" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+</a>
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center hover:bg-primary-container hover:text-pure-white transition-all rounded-lg" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center hover:bg-primary-container hover:text-pure-white transition-all rounded-lg" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+</a>
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center hover:bg-primary-container hover:text-pure-white transition-all rounded-lg" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+</div>
+</div>
+</div>
+<!-- Inquiry Form -->
+<div class="lg:col-span-7 bg-surface-container-low p-8 md:p-12 rounded-xl shadow-sm">
+<form class="space-y-6" id="contactForm">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-deep-forest">Full Name</label>
+<input class="w-full bg-transparent border-b border-outline hover:border-primary focus:border-primary focus:ring-0 transition-colors py-2 outline-none" placeholder="e.g. Rahul Sharma" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-deep-forest">Email Address</label>
+<input class="w-full bg-transparent border-b border-outline hover:border-primary focus:border-primary focus:ring-0 transition-colors py-2 outline-none" placeholder="rahul@example.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-deep-forest">Phone Number</label>
+<input class="w-full bg-transparent border-b border-outline hover:border-primary focus:border-primary focus:ring-0 transition-colors py-2 outline-none" placeholder="+91 00000 00000" type="tel"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-deep-forest">Subject</label>
+<select class="w-full bg-transparent border-b border-outline hover:border-primary focus:border-primary focus:ring-0 transition-colors py-2 outline-none appearance-none">
+<option>Consultation Inquiry</option>
+<option>Product Question</option>
+<option>Bulk Order</option>
+<option>Others</option>
+</select>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-deep-forest">Message</label>
+<textarea class="w-full bg-transparent border-b border-outline hover:border-primary focus:border-primary focus:ring-0 transition-colors py-2 outline-none resize-none" placeholder="How can we help you today?" rows="4"></textarea>
+</div>
+<button class="w-full md:w-auto px-12 py-4 bg-primary text-pure-white font-label-md text-label-md rounded-full hover:opacity-90 active:scale-95 transition-all flex items-center justify-center gap-2" type="submit">
+                            Send Message
+                            <span class="material-symbols-outlined text-[20px]" data-icon="send">send</span>
+</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Map Section (Asymmetric Placeholder) -->
+<section class="w-full px-margin-mobile md:px-margin-desktop mb-20">
+<div class="relative w-full h-[400px] bg-surface-container-high rounded-xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-700">
+<img alt="A bird's-eye view map representation of the Firozabad district, styled with a minimalist and sophisticated touch. The map features subtle green and beige highlights to represent local geography, maintaining the scientific-naturalist aesthetic of the brand. Soft lighting and low contrast outlines define the boundaries without cluttering the visual field." class="w-full h-full object-cover" data-location="Firozabad" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiklaILKkHPYrwwQfkOdfXmpPRZsdE--jJoQx6ZX74Xl6P5o5kgyGy5zqRO39jRPdfxie5_W_8VD2zL0m2xSnQ-3VFSZ9XqHoEWoV9o7F5WGL4gE3KMY9QnNrLEhDLCOVpC4ovvOT2DlPxbxCiXTKiO1tVhYA8k6woPV2JYiVuhyvhLq3JHm_UwLGs6FY-JfUnR0Q8mstGgN6TDfV8ltW9N38_nPELOPyjaJKupZ49rbKuel0sEIaGzcqe0uriX8nujKno2_tKM-ot"/>
+<div class="absolute inset-0 bg-deep-forest/10 pointer-events-none"></div>
+<div class="absolute bottom-8 left-8 bg-surface p-6 rounded-lg shadow-xl max-w-xs">
+<p class="font-headline-md text-headline-md text-deep-forest mb-2">Visit Us</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Our doors are open Monday to Saturday, 9 AM — 6 PM.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<!-- Footer -->
+<footer class="bg-deep-forest text-on-primary py-12 md:py-16">
+    <div class="px-4 md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 mb-12">
+        <div class="sm:col-span-2">
+            <div class="flex items-center gap-2 mb-4 md:mb-6">
+                <img alt="Logo" class="h-16 md:h-20" src="images/trikut-ayurveda.webp"/>
+                <span class="font-headline-md text-xl md:text-headline-md text-pure-white font-bold">TRIKUT AYURVEDA</span>
+            </div>
+            <p class="font-body-md opacity-70 max-w-md mb-6 md:mb-8 text-sm md:text-base">
+                Trikut Ayurveda Private Limited combines ancient Ayurvedic wisdom with modern practices to offer safe, effective, and natural remedies that support holistic health and well-being.
+            </p>
+            <div class="flex gap-4">
+                <a class="w-10 h-10 rounded-full border border-pure-white/20 flex items-center justify-center hover:bg-primary-fixed hover:text-primary transition-all" href="#">
+                    <span class="material-symbols-outlined text-[20px]">public</span>
+                </a>
+                <a class="w-10 h-10 rounded-full border border-pure-white/20 flex items-center justify-center hover:bg-primary-fixed hover:text-primary transition-all" href="#">
+                    <span class="material-symbols-outlined text-[20px]">mail</span>
+                </a>
+            </div>
+        </div>
+        <div>
+            <h4 class="font-label-md text-secondary-fixed mb-4 md:mb-6 uppercase tracking-wider text-xs md:text-sm">Quick Menu</h4>
+            <ul class="space-y-3 md:space-y-4 font-body-md opacity-80 text-sm">
+                <li><a class="hover:text-secondary-fixed transition-colors" href="index.html">Home</a></li>
+                <li><a class="hover:text-secondary-fixed transition-colors" href="about.html">About Us</a></li>
+                <li><a class="hover:text-secondary-fixed transition-colors" href="/product">Our Products</a></li>
+                <li><a class="hover:text-secondary-fixed transition-colors" href="#">Health Blog</a></li>
+                <li><a class="hover:text-secondary-fixed transition-colors" href="#">Contact</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4 class="font-label-md text-secondary-fixed mb-4 md:mb-6 uppercase tracking-wider text-xs md:text-sm">Contact Info</h4>
+            <ul class="space-y-3 md:space-y-4 font-body-md opacity-80 text-sm">
+                <li class="flex gap-3">
+                    <span class="material-symbols-outlined text-[18px]">location_on</span>
+                    <span>Moh Karwala, Firozabad,<br/>District Firozabad.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="material-symbols-outlined text-[18px]">call</span>
+                    <a class="hover:text-secondary-fixed" href="tel:7234845626">7234845626</a>
+                </li>
+                <li class="flex gap-3">
+                    <span class="material-symbols-outlined text-[18px]">mail</span>
+                    <a class="hover:text-secondary-fixed break-all" href="mailto:trikutayurvedapvtltd@gmail.com">trikutayurvedapvtltd@gmail.com</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="px-4 md:px-margin-desktop max-w-container-max mx-auto border-t border-pure-white/10 pt-8 text-center flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="font-caption opacity-60 text-xs md:text-body-md">
+            © 2024 Trikut Ayurveda. Ancient Wisdom, Modern Science.
+        </p>
+        <div class="flex gap-6 font-caption opacity-60 text-xs md:text-body-md">
+            <a class="hover:underline" href="#">Privacy Policy</a>
+            <a class="hover:underline" href="#">Terms of Service</a>
+        </div>
+    </div>
+</footer>
+
+<!-- Mobile Bottom Navigation Bar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface-container-lowest border-t border-outline-variant z-40 shadow-lg flex justify-around items-center py-2">
+    <a class="flex flex-col items-center justify-center text-primary text-xs font-semibold" href="#">
+        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+        <span>Home</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-on-surface-variant text-xs" href="#products">
+        <span class="material-symbols-outlined">kebab_dining</span>
+        <span>Products</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-on-surface-variant text-xs" href="#">
+        <span class="material-symbols-outlined">medical_services</span>
+        <span>Services</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-on-surface-variant text-xs" href="#">
+        <span class="material-symbols-outlined">self_care</span>
+        <span>Wellness</span>
+    </a>
+</nav>
+
+<!-- JavaScript Linked at Bottom -->
+<script src="js/main.js"></script>
+</body>
+</html>
+</body></html>

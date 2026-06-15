@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Trikut Ayurveda</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        html { scroll-behavior: smooth; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#165a4f",
+                    "secondary": "#7d5700",
+                    "tertiary-fixed-dim": "#93d3c5",
+                    "inverse-primary": "#a1d494",
+                    "ink": "#1A1A1A",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#3b6934",
+                    "on-secondary-container": "#704e00",
+                    "surface-variant": "#e2e2e2",
+                    "surface-container": "#eeeeee",
+                    "outline-variant": "#c2c9bb",
+                    "deep-forest": "#1B3617",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#f9f9f9",
+                    "primary-container": "#2d5a27",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#23501e",
+                    "outline": "#72796e",
+                    "on-primary-container": "#9dd090",
+                    "on-primary": "#ffffff",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-surface": "#1a1c1c",
+                    "on-tertiary-fixed": "#00201b",
+                    "tertiary-fixed": "#afefe0",
+                    "on-secondary-fixed": "#271900",
+                    "on-secondary-fixed-variant": "#5f4100",
+                    "surface-container-high": "#e8e8e8",
+                    "surface": "#f9f9f9",
+                    "on-tertiary-container": "#90cfc1",
+                    "inverse-surface": "#2f3131",
+                    "pure-white": "#FFFFFF",
+                    "on-secondary": "#ffffff",
+                    "on-surface-variant": "#42493e",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#fbbb43",
+                    "secondary-fixed": "#ffdeab",
+                    "tertiary": "#004138",
+                    "surface-container-low": "#f3f3f3",
+                    "primary-fixed-dim": "#a1d494",
+                    "on-primary-fixed": "#002201",
+                    "on-tertiary-fixed-variant": "#055046",
+                    "earth-clay": "#A67C52",
+                    "primary-fixed": "#bcf0ae",
+                    "on-background": "#1a1c1c",
+                    "background": "#f9f9f9",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dadada",
+                    "secondary-container": "#febe46",
+                    "inverse-on-surface": "#f1f1f1",
+                    "primary": "#154212"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "unit": "8px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "48px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-lg-mobile": ["Libre Caslon Text"],
+                    "headline-lg": ["Libre Caslon Text"],
+                    "display-lg": ["Libre Caslon Text"],
+                    "body-md": ["Hanken Grotesk"],
+                    "label-md": ["Hanken Grotesk"],
+                    "headline-md": ["Libre Caslon Text"],
+                    "caption": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-surface font-body-md text-on-surface overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-[60] bg-surface/90 backdrop-blur-md transition-all duration-200">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="spa">spa</span>
+<span class="font-headline-md text-headline-md tracking-tight text-primary uppercase">TRIKUT</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Products</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Services</a>
+<a class="font-label-md text-label-md text-primary font-bold underline decoration-2 underline-offset-8" href="#">About Us</a>
+</div>
+<button class="flex items-center gap-2 bg-primary text-on-primary px-6 py-2 rounded-full font-label-md text-label-md hover:opacity-90 transition-all">
+<span class="material-symbols-outlined text-[20px]" data-icon="call">call</span>
+            Call Us
+        </button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[600px] flex items-center justify-center text-center px-margin-mobile md:px-margin-desktop overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Ayurvedic Heritage" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZRG_mCtFF3bjrM3d9zacc6e9kILbrdPdk9WGXJy4WQ-6j4rHdq2yGRwBID82-Ob8QwHc0TUXxziPHkvYKF6gftSPPXnQwyPpbS6CvjMqfz621cXM0vex_4-fJe4oiUckjci207cGDd0OlXbpvEhb9VV9c-FszIZJs0m-lZriqQ24p4lbVkp9Y86TlmiYRJ36yJ0u9b8oWVPJl1gvKXyDQ-5ZiFSdRQczne8C8am8xiiVdExilrO8bmQpLcKIGD1EhLhKjKbOyFsju"/>
+<div class="absolute inset-0 bg-deep-forest/50 mix-blend-multiply"></div>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto space-y-6">
+<h1 class="font-display-lg text-display-lg md:text-[64px] text-pure-white leading-tight drop-shadow-lg">
+                Experience True Wellness Naturally
+            </h1>
+<p class="font-headline-md text-headline-md text-pure-white/90 font-light italic">
+                Discover Our Ayurvedic Heritage and Purpose
+            </p>
+<div class="pt-12">
+<a class="inline-flex items-center justify-center w-12 h-12 rounded-full border-2 border-pure-white text-pure-white animate-bounce" href="#our-commitment">
+<span class="material-symbols-outlined" data-icon="expand_more">expand_more</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Our Commitment Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-pure-white" id="our-commitment">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<span class="uppercase tracking-widest text-secondary font-label-md text-label-md">Our Commitment</span>
+<h2 class="font-headline-lg text-headline-lg md:text-[40px] text-deep-forest leading-tight">Rooted in Excellence</h2>
+<div class="space-y-6 text-on-surface-variant font-body-lg text-body-lg">
+<p class="">We are dedicated to providing authentic Ayurvedic solutions tailored to improve your health and vitality. Founded in December 2024, Trikut Ayurveda emerged from a vision of integrating traditional Ayurvedic knowledge into contemporary lifestyles, ensuring sustainable health solutions for all.</p>
+<p class="">We have proudly served a diverse clientele, including individuals seeking natural health remedies, wellness enthusiasts, and families committed to holistic health solutions. Our commitment to quality and excellence has earned us recognition in the industry, receiving awards for innovation and outstanding contributions to Ayurvedic health.</p>
+</div>
+<div class="flex items-center gap-4 p-6 bg-surface-container-low rounded-xl border-l-4 border-primary">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="award_star">award_star</span>
+<p class="font-label-md text-label-md italic text-primary">Recognized for Innovation and Outstanding Contributions to Ayurvedic Health</p>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Ayurvedic Herbs and Ingredients" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIBQPJqjy6KAJb9uoLKMxIy0Dyyjda06TqeUEfKgYXxFlpwd1hDyKmZOGAwWENjgtYHdSlckc2enh8_ZbW-Q532coGtP5rlG-X2HDlx74uyDWakcpJKyk1-re8i0b2k-iNEuLEC8PNuefiMuoCnf_yGiKnpt4XsbM85DJJmXT2Zwip_LQ1tWmxgXLTk-P6vaAL0Efd5Gzig-Dac0cuoRIVf55Jxlr3xhStomzMhhMbdFKion66JyL8tLNcxd-Yrk1Z_HDiUrOYtiVG4yc"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-primary p-8 rounded-xl shadow-xl hidden md:block">
+<p class="text-pure-white font-display-lg text-display-lg">Est.</p>
+<p class="text-primary-fixed font-headline-md">2024</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Guiding Principles -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-low">
+<div class="max-w-container-max mx-auto text-center space-y-16">
+<div class="space-y-4">
+<h2 class="font-headline-lg text-headline-lg text-deep-forest">Our Guiding Principles</h2>
+<p class="font-headline-md text-headline-md text-primary italic">Empowering Wellness Naturally</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mx-auto">
+                    To deliver natural and effective Ayurvedic remedies that enhance health and vitality. Our mission is rooted in the belief that nature provides the best solutions for health. We strive to ensure our products are accessible, effective, and grounded in traditional Ayurvedic practices, promoting overall well-being for our customers.
+                </p>
+</div>
+</div>
+</section>
+<!-- Mission & Vision -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-deep-forest text-pure-white relative overflow-hidden">
+<div class="absolute top-0 right-0 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-[400px]" data-icon="eco">eco</span>
+</div>
+<div class="max-w-container-max mx-auto space-y-16 relative z-10">
+<div class="text-center space-y-6">
+<h2 class="font-headline-lg text-headline-lg text-primary-fixed">Authentic Ayurvedic Healthcare &amp; Natural Wellness Solutions</h2>
+<p class="font-body-lg text-body-lg text-surface-variant max-w-4xl mx-auto">
+                    At Trikut Ayurveda, we are dedicated to reviving the ancient science of Ayurveda by offering authentic, safe, and effective herbal products for modern health concerns. Our curated range of natural healthcare products, ayurvedic supplements, and wellness formulations are designed to promote holistic well-being and restore the body’s natural balance.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="p-12 bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 space-y-6">
+<div class="w-16 h-16 bg-primary-fixed/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-fixed text-4xl" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-secondary-fixed">Our Mission – Natural, Safe &amp; Effective Ayurvedic Remedies</h3>
+<p class="font-body-lg text-body-lg text-surface-variant leading-relaxed">
+                        Our mission is simple yet powerful – to deliver natural, safe, and effective Ayurvedic remedies that promote wellness, balance, and vitality in everyday life.
+                    </p>
+</div>
+<div class="p-12 bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 space-y-6">
+<div class="w-16 h-16 bg-tertiary-fixed/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary-fixed text-4xl" data-icon="visibility">visibility</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-tertiary-fixed-dim">Our Vision – Reviving Ancient Ayurvedic Wisdom</h3>
+<p class="font-body-lg text-body-lg text-surface-variant leading-relaxed">
+                        At Trikut Ayurveda, we envision a world where people return to nature for healing. Our goal is to revive ancient Ayurvedic knowledge and make it relevant for today’s lifestyle. We aspire to become India’s most trusted Ayurvedic brand, dedicated to helping individuals achieve optimal health through the power of herbal remedies and natural formulations.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Who We Are -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="md:w-1/2 space-y-8">
+<h2 class="font-headline-lg text-headline-lg text-deep-forest">Who We Are – Trikut Ayurveda Private Limited</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Trikut Ayurveda Private Limited is a non-government private company, legally incorporated under the Ministry of Corporate Affairs (MCA). We are headquartered in Uttar Pradesh, India, and actively involved in the retail sale of pharmaceuticals, medical, and orthopedic goods.
+                </p>
+<div class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">domain</span>
+                        Non-government Private Company
+                    </p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">how_to_reg</span>
+                        Legally incorporated under the Ministry of Corporate Affairs (MCA)
+                    </p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">location_on</span>
+                        Headquartered in Uttar Pradesh, India
+                    </p>
+</div>
+</div>
+<div class="md:w-1/2 w-full">
+<div class="bg-surface-container p-8 rounded-2xl border border-outline-variant">
+<h4 class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-6">Corporate Profile</h4>
+<p class="font-body-md text-on-surface-variant mb-6">Our growing product portfolio includes Ayurvedic medicines, herbal supplements, wellness products, and natural healthcare items that are designed to support your body, mind, and spirit.</p>
+<div class="p-6 bg-pure-white rounded-xl shadow-inner font-mono text-sm space-y-2">
+<p class="text-on-surface-variant">Corporate Identification Number (CIN):</p>
+<p class="text-primary font-bold text-lg">U47721UP2024PTC213577</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Products & Services -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-pure-white">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline-lg text-headline-lg text-deep-forest">Core Products &amp; Services</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mx-auto">
+                    At Trikut Ayurveda, our range of products covers various health needs:
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Product 1 -->
+<div class="flex flex-col gap-4 p-8 rounded-2xl bg-surface-container-low border border-outline-variant hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl">medication</span>
+<h4 class="font-headline-md text-headline-md text-primary">Herbal Supplements</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Natural formulations for immunity, digestion, skin health, stress relief, and more.</p>
+</div>
+<!-- Product 2 -->
+<div class="flex flex-col gap-4 p-8 rounded-2xl bg-surface-container-low border border-outline-variant hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl">healing</span>
+<h4 class="font-headline-md text-headline-md text-primary">Ayurvedic Medicines</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Classical and proprietary medicines based on the ancient scriptures like Charaka Samhita and Sushruta Samhita.</p>
+</div>
+<!-- Product 3 -->
+<div class="flex flex-col gap-4 p-8 rounded-2xl bg-surface-container-low border border-outline-variant hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl">medical_services</span>
+<h4 class="font-headline-md text-headline-md text-primary">Pain Relief Products</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Natural balms, oils, and creams for muscular, joint, and orthopedic support.</p>
+</div>
+<!-- Product 4 -->
+<div class="flex flex-col gap-4 p-8 rounded-2xl bg-surface-container-low border border-outline-variant hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl">health_and_safety</span>
+<h4 class="font-headline-md text-headline-md text-primary">Health and Wellness Kits</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Customized kits for detox, immunity, women's health, and diabetic care.</p>
+</div>
+<!-- Service 5 -->
+<div class="flex flex-col gap-4 p-8 rounded-2xl bg-surface-container-low border border-outline-variant hover:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl">support_agent</span>
+<h4 class="font-headline-md text-headline-md text-primary">Consultation Services</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">We also provide Ayurvedic consultation and lifestyle guidance, bridging the gap between modern needs and holistic healing.</p>
+</div>
+<div class="flex flex-col justify-center items-center p-8 rounded-2xl bg-deep-forest text-pure-white text-center">
+<p class="font-headline-md mb-4">Coming Soon</p>
+<p class="text-sm opacity-80">Expansion of our orthopedic support and specialized natural skincare range.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Sustainability & Ethics -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-highest">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-5 order-2 md:order-1">
+<img alt="Sustainable farming" class="rounded-2xl shadow-lg grayscale hover:grayscale-0 transition-all duration-700 w-full" src="images/hamepuspa.png"/>
+</div>
+<div class="md:col-span-7 space-y-8 order-1 md:order-2">
+<h2 class="font-headline-lg text-headline-lg text-deep-forest">Commitment to Sustainability &amp; Ethical Ayurveda</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    We understand that health begins with the planet, which is why sustainability is a core value at Trikut Ayurveda.
+                </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div class="space-y-3">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary">package_2</span>
+<h5 class="font-label-md text-primary font-bold">Earth-First Packaging</h5>
+</div>
+<p class="font-body-md text-on-surface-variant">We use biodegradable and recyclable packaging to reduce our environmental impact.</p>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary">pets</span>
+<h5 class="font-label-md text-primary font-bold">Cruelty-Free</h5>
+</div>
+<p class="font-body-md text-on-surface-variant">None of our products are tested on animals. We maintain a strict cruelty-free policy.</p>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary">groups</span>
+<h5 class="font-label-md text-primary font-bold">Empowering Farmers</h5>
+</div>
+<p class="font-body-md text-on-surface-variant">We collaborate with local Ayurvedic practitioners and empower rural farmers by offering them fair pricing for their herbal produce.</p>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary">eco</span>
+<h5 class="font-label-md text-primary font-bold">Sustainable Sourcing</h5>
+</div>
+<p class="font-body-md text-on-surface-variant">Ensuring that the rare herbs we use are harvested sustainably to protect biodiversity.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Regulatory Compliance -->
+<section class="py-20 px-margin-mobile md:px-margin-desktop bg-primary text-on-primary">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-12">
+<h2 class="font-headline-lg text-headline-lg text-primary-fixed">Regulatory Compliance &amp; Standards</h2>
+<p class="text-primary-fixed/80 max-w-3xl mx-auto mt-4">
+                    Trikut Ayurveda operates in strict compliance with Indian regulatory bodies. Registered under the Ministry of Corporate Affairs (MCA) with CIN: U47721UP2024PTC213577.
+                </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="bg-pure-white/10 p-6 rounded-xl border border-pure-white/20 text-center flex flex-col items-center justify-center min-h-[140px] gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-3xl">verified</span>
+<p class="font-headline-md text-primary-fixed uppercase leading-none">AYUSH</p>
+<p class="text-xs uppercase tracking-widest font-label-md opacity-80">Ministry Standards</p>
+</div>
+<div class="bg-pure-white/10 p-6 rounded-xl border border-pure-white/20 text-center flex flex-col items-center justify-center min-h-[140px] gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-3xl">fact_check</span>
+<p class="font-headline-md text-primary-fixed uppercase leading-none">GMP</p>
+<p class="text-xs uppercase tracking-widest font-label-md opacity-80">Certified Facilities</p>
+</div>
+<div class="bg-pure-white/10 p-6 rounded-xl border border-pure-white/20 text-center flex flex-col items-center justify-center min-h-[140px] gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-3xl">security</span>
+<p class="font-headline-md text-primary-fixed uppercase leading-none">FSSAI</p>
+<p class="text-xs uppercase tracking-widest font-label-md opacity-80">Food Safety Guidelines</p>
+</div>
+<div class="bg-pure-white/10 p-6 rounded-xl border border-pure-white/20 text-center flex flex-col items-center justify-center min-h-[140px] gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-3xl">approval</span>
+<p class="font-headline-md text-primary-fixed uppercase leading-none">MCA</p>
+<p class="text-xs uppercase tracking-widest font-label-md opacity-80">Legally Licensed</p>
+</div>
+</div>
+<div class="mt-12 text-center text-sm opacity-60 max-w-2xl mx-auto">
+                Licensed to retail pharmaceuticals, medical, and orthopedic goods. All products are laboratory tested for purity and efficacy.
+            </div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-deep-forest text-on-primary py-16 px-margin-mobile flex flex-col items-center gap-12 mb-16 md:mb-0">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed text-4xl" data-icon="spa">spa</span>
+<span class="font-headline-md text-headline-md text-pure-white tracking-widest uppercase">TRIKUT AYURVEDA</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 w-full max-w-4xl text-center md:text-left">
+<div class="space-y-4">
+<h6 class="font-label-md text-secondary-fixed">Company</h6>
+<ul class="space-y-2 text-sm opacity-70">
+<li class=""><a class="hover:text-pure-white" href="#">Our Story</a></li>
+<li class=""><a class="hover:text-pure-white" href="#">Corporate Identity</a></li>
+<li class=""><a class="hover:text-pure-white" href="#">Sustainability</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h6 class="font-label-md text-secondary-fixed">Resources</h6>
+<ul class="space-y-2 text-sm opacity-70">
+<li class=""><a class="hover:text-pure-white" href="#">Product FAQ</a></li>
+<li class=""><a class="hover:text-pure-white" href="#">Usage Guides</a></li>
+<li class=""><a class="hover:text-pure-white" href="#">Blog</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h6 class="font-label-md text-secondary-fixed">Support</h6>
+<ul class="space-y-2 text-sm opacity-70">
+<li class=""><a class="hover:text-pure-white" href="#">Contact Us</a></li>
+<li class=""><a class="hover:text-pure-white" href="#">Consultation</a></li>
+<li class=""><a class="hover:text-pure-white" href="#">Shipping Policy</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h6 class="font-label-md text-secondary-fixed">Legal</h6>
+<ul class="space-y-2 text-sm opacity-70">
+<li class=""><a class="hover:text-pure-white" href="#">Privacy Policy</a></li>
+<li class=""><a class="hover:text-pure-white" href="#">Terms of Service</a></li>
+<li class=""><a class="hover:text-pure-white" href="#">Compliance</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-white/10 w-full text-center text-xs opacity-50 space-y-2">
+<p class="">© 2024 Trikut Ayurveda Private Limited. Ancient Wisdom, Modern Science.</p>
+<p class="">Registered Headquarters: Uttar Pradesh, India.</p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 border-t border-outline-variant bg-surface-container-lowest z-50">
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-label-md text-[10px] uppercase hover:text-primary transition-all px-3 py-1" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-label-md text-[10px] uppercase hover:text-primary transition-all px-3 py-1" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="">Products</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-label-md text-[10px] uppercase hover:text-primary transition-all px-3 py-1" href="#">
+<span class="material-symbols-outlined" data-icon="medical_services">medical_services</span>
+<span class="">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary font-bold font-label-md text-[10px] uppercase bg-primary-fixed/20 rounded-xl px-3 py-1 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="info" style="font-variation-settings: 'FILL' 1;">info</span>
+<span class="">About</span>
+</a>
+</nav>
+<script>
+    window.addEventListener('scroll', () => {
+        const header = document.querySelector('header');
+        if (window.scrollY > 50) {
+            header.classList.add('shadow-md');
+            header.classList.remove('bg-surface/90');
+            header.classList.add('bg-pure-white');
+        } else {
+            header.classList.remove('shadow-md');
+            header.classList.add('bg-surface/90');
+            header.classList.remove('bg-pure-white');
+        }
+    });
+</script>
+</body></html>

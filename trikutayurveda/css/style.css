@@ -1,0 +1,51 @@
+*{
+    cursor:pointer;
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.bg-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../images/header.png') !important;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Premium feeling scroll bar */
+::-webkit-scrollbar { 
+    width: 6px; 
+}
+::-webkit-scrollbar-track { 
+    background: #f1f1f1; 
+}
+::-webkit-scrollbar-thumb { 
+    background: #1B3617; 
+}
+
+.my-nav {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+}
+
+/* --- Responsive Menu Handle Styles --- */
+.drawer-active {
+    pointer-events: auto !important;
+    visibility: visible !important;
+}
+.drawer-active #drawer-overlay {
+    opacity: 1 !important;
+}
+.drawer-active #drawer-content {
+    transform: translateX(0) !important;
+}
+
+.my-badges{
+    opacity: 0.2!important;
+}
+
+.mycontact{
+     background: linear-gradient(rgba(27, 54, 23, 0.7), rgba(27, 54, 23, 0.7)), url('https://images.unsplash.com/photo-1605273330650-994df5ca4c8e?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+}
